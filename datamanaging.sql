@@ -1,5 +1,5 @@
----SMART CITY MANAGEMENT SYSTEM – DML PHASE
----CMPE343 Term Project Student 3 – Data Manager
+---SMART CITY MANAGEMENT SYSTEM – DML 
+
 
 -- ---------------------------------------------------------------
 -- PHASE 1: BASE TABLES (No Foreign Keys)
