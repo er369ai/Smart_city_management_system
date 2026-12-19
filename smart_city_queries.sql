@@ -1,8 +1,4 @@
--- =====================================================
--- SMART CITY MANAGEMENT SYSTEM - QUERIES (17)
--- Run smart_city.sql first (creates tables + data).
 
--- =====================================================
 
 -- Q1: All requests with citizen, category and district (JOIN)
 SELECT r.request_id, c.first_name || ' ' || c.last_name AS citizen,
