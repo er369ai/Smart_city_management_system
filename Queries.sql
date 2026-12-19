@@ -1,7 +1,5 @@
 -- ---------------------------------------------------------------
 -- SMART CITY MANAGEMENT SYSTEM – 15 QUERIES
--- CMPE343 Term Project
--- Student 4 – Queries and Report Manager
 -- ---------------------------------------------------------------
 
 
