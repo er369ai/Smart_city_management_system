@@ -1,6 +1,6 @@
 
--- Smart City Management System - DDL Script (PostgreSQL)
--- CMPE343 Term Project - Student 2 (SQL Developer)
+-- Smart City Management System - DDL 
+
 
 
 -- 1. CityZone
